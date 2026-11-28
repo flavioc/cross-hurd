@@ -167,7 +167,6 @@ download_glibc() {
     git pull &&
     git checkout $GLIBC_TAG &&
     apply_patch $SCRIPT_DIR/patches/glibc/tg-unlockpt-chroot.diff 1 &&
-    apply_patch $SCRIPT_DIR/patches/glibc/submitted-AF_LINK.diff 1 &&
     apply_patch $SCRIPT_DIR/patches/glibc/unsubmitted-prof-eintr.diff 1 &&
     apply_patch $SCRIPT_DIR/patches/glibc/unsubmitted-getaux_at_secure.diff 1 &&
     apply_patch $SCRIPT_DIR/patches/glibc/tg-mach-hurd-link.diff 1 &&
