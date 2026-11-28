@@ -53,10 +53,11 @@ Index: gnumach/kern/boot_script.c
  /* List of builtin symbols.  */
  static struct sym builtin_symbols[] =
  {
-   { "task-create", VAL_FUNC, (long) create_task, VAL_TASK, 0 },
-   { "task-resume", VAL_FUNC, (long) resume_task, VAL_NONE, 1 },
-   { "prompt-task-resume", VAL_FUNC, (long) prompt_resume_task, VAL_NONE, 1 },
-+  { "ramdisk-create", VAL_FUNC, (long) ramdisk_create, VAL_STR, 0 },
+   { "task-create", VAL_FUNC, (intptr_t) create_task, VAL_TASK, 0 },
+   { "task-resume", VAL_FUNC, (intptr_t) resume_task, VAL_NONE, 1 },
+   { "prompt-task-resume",
+     VAL_FUNC, (intptr_t) prompt_resume_task, VAL_NONE, 1 },
++  { "ramdisk-create", VAL_FUNC, (intptr_t) ramdisk_create, VAL_STR, 0 },
  };
  #define NUM_BUILTIN (sizeof (builtin_symbols) / sizeof (builtin_symbols[0]))
  
