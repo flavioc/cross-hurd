@@ -157,7 +157,7 @@ NCURSES_URL=$GNU_REPO/ncurses/$NCURSES_PKG
 FILE_VERSION=5.45
 FILE_SRC=file-$FILE_VERSION
 FILE_PKG=$FILE_SRC.tar.gz
-FILE_URL=http://ftp.astron.com/pub/file/$FILE_PKG
+FILE_URL=https://astron.com/pub/file/$FILE_PKG
 
 # gdb
 GDB_SRC=binutils-gdb
