@@ -1,6 +1,6 @@
 # Package versions.
 FLEX_VERSION=2.6.4
-ZLIB_VERSION=1.3.1
+ZLIB_VERSION=1.4
 BZIP2_VERSION=1.0.8
 # e2fsprogs 1.45.4 is failing due to something with sys/mount.h in configure
 E2FSPROGS_VERSION=1.44.1
